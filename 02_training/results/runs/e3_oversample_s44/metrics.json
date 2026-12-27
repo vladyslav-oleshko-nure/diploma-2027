@@ -1,0 +1,341 @@
+{
+  "run": "e3_oversample_s44",
+  "config": "e3_oversample",
+  "seed": 44,
+  "val": {
+    "n": 523,
+    "accuracy": 0.8527724665391969,
+    "macro_f1": 0.826123156851557,
+    "per_class": {
+      "controller_good": {
+        "precision": 0.9574468085106383,
+        "recall": 0.8653846153846154,
+        "f1": 0.9090909090909091,
+        "support": 52
+      },
+      "controller_bad": {
+        "precision": 0.6818181818181818,
+        "recall": 0.8333333333333334,
+        "f1": 0.7499999999999999,
+        "support": 18
+      },
+      "motors_good": {
+        "precision": 0.8465909090909091,
+        "recall": 0.9371069182389937,
+        "f1": 0.88955223880597,
+        "support": 159
+      },
+      "motors_bad": {
+        "precision": 0.7704918032786885,
+        "recall": 0.6438356164383562,
+        "f1": 0.7014925373134328,
+        "support": 73
+      },
+      "power_good": {
+        "precision": 0.9411764705882353,
+        "recall": 0.8648648648648649,
+        "f1": 0.9014084507042254,
+        "support": 148
+      },
+      "power_bad": {
+        "precision": 0.7654320987654321,
+        "recall": 0.8493150684931506,
+        "f1": 0.8051948051948052,
+        "support": 73
+      }
+    },
+    "confusion": [
+      [
+        45,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        15,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        149,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        26,
+        47,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        128,
+        19
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        7,
+        62
+      ]
+    ],
+    "quality_2class": {
+      "tp": 128,
+      "fp": 36,
+      "fn": 36,
+      "tn": 323,
+      "overkill_rate": 0.06883365200764818,
+      "escape_rate": 0.06883365200764818,
+      "defect_recall": 0.7804878048780488,
+      "defect_precision": 0.7804878048780488
+    },
+    "errors": {
+      "total": 77,
+      "category": 6,
+      "quality": 71
+    },
+    "loss": 0.4833977520465851,
+    "bootstrap_95ci": {
+      "n_boot": 1000,
+      "seed": 0,
+      "macro_f1": [
+        0.7812076228022572,
+        0.8662104740579791
+      ],
+      "recall": {
+        "controller_good": [
+          0.7670361145703611,
+          0.9508587041373926
+        ],
+        "controller_bad": [
+          0.636244019138756,
+          1.0
+        ],
+        "motors_good": [
+          0.8994073536526367,
+          0.9751552795031055
+        ],
+        "motors_bad": [
+          0.532258064516129,
+          0.7529582267689684
+        ],
+        "power_good": [
+          0.8060561497326203,
+          0.918918918918919
+        ],
+        "power_bad": [
+          0.771399613899614,
+          0.9305793378995434
+        ]
+      }
+    }
+  },
+  "test": {
+    "n": 534,
+    "accuracy": 0.848314606741573,
+    "macro_f1": 0.7984369702424233,
+    "per_class": {
+      "controller_good": {
+        "precision": 0.8775510204081632,
+        "recall": 0.86,
+        "f1": 0.8686868686868686,
+        "support": 50
+      },
+      "controller_bad": {
+        "precision": 0.631578947368421,
+        "recall": 0.6,
+        "f1": 0.6153846153846154,
+        "support": 20
+      },
+      "motors_good": {
+        "precision": 0.8688524590163934,
+        "recall": 0.9578313253012049,
+        "f1": 0.9111747851002866,
+        "support": 166
+      },
+      "motors_bad": {
+        "precision": 0.796875,
+        "recall": 0.6710526315789473,
+        "f1": 0.7285714285714285,
+        "support": 76
+      },
+      "power_good": {
+        "precision": 0.9027777777777778,
+        "recall": 0.8843537414965986,
+        "f1": 0.8934707903780069,
+        "support": 147
+      },
+      "power_bad": {
+        "precision": 0.7733333333333333,
+        "recall": 0.7733333333333333,
+        "f1": 0.7733333333333333,
+        "support": 75
+      }
+    },
+    "confusion": [
+      [
+        43,
+        6,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        5,
+        12,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        159,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        24,
+        51,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        130,
+        16
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        14,
+        58
+      ]
+    ],
+    "quality_2class": {
+      "tp": 128,
+      "fp": 30,
+      "fn": 43,
+      "tn": 333,
+      "overkill_rate": 0.056179775280898875,
+      "escape_rate": 0.08052434456928839,
+      "defect_recall": 0.7485380116959064,
+      "defect_precision": 0.810126582278481
+    },
+    "errors": {
+      "total": 81,
+      "category": 9,
+      "quality": 72
+    },
+    "loss": 0.4900704026222229,
+    "bootstrap_95ci": {
+      "n_boot": 1000,
+      "seed": 0,
+      "macro_f1": [
+        0.7481724966762219,
+        0.8438788582332508
+      ],
+      "recall": {
+        "controller_good": [
+          0.7560840108401085,
+          0.9474937343358394
+        ],
+        "controller_bad": [
+          0.384375,
+          0.8095238095238095
+        ],
+        "motors_good": [
+          0.9281328908448164,
+          0.9830579096045198
+        ],
+        "motors_bad": [
+          0.5593095712861416,
+          0.7728858350951373
+        ],
+        "power_good": [
+          0.8283446179697538,
+          0.9352747589162712
+        ],
+        "power_bad": [
+          0.6749282786885247,
+          0.8641975308641975
+        ]
+      }
+    }
+  },
+  "model": {
+    "arch": "mnv3s",
+    "params_total": 1524006,
+    "params_trainable_lp": 596998,
+    "macs_256": 72157184,
+    "checkpoint_mb": 5.942
+  },
+  "onnx": {
+    "ok": true,
+    "export_args": {
+      "dynamo": true,
+      "opset_version": 18,
+      "external_data": false
+    },
+    "opset": 18,
+    "size_mb": 6.062,
+    "parity_max_abs_diff": 8.678436279296875e-05,
+    "parity_argmax_agreement": 1.0,
+    "parity_n": 523,
+    "onnxruntime": "1.32.0",
+    "onnx": "1.23.2"
+  },
+  "stages": [
+    {
+      "stage": "LP",
+      "epochs_run": 8,
+      "best_epoch": 3,
+      "best_val_macro_f1": 0.7550923864,
+      "best_val_loss": 0.4826664328575134,
+      "stop_reason": "early_stop(patience=5)",
+      "time_s": 10.0,
+      "lr": 0.001,
+      "max_epochs": 30,
+      "patience": 5
+    },
+    {
+      "stage": "FT",
+      "epochs_run": 30,
+      "best_epoch": 15,
+      "best_val_macro_f1": 0.8261231569,
+      "best_val_loss": 0.4833977520465851,
+      "stop_reason": "early_stop(patience=15)",
+      "time_s": 79.9,
+      "lr": 0.0005,
+      "max_epochs": 100,
+      "patience": 15
+    }
+  ],
+  "train_time_s": 90.0,
+  "total_time_s": 103.1
+}

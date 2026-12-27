@@ -1,0 +1,17 @@
+{
+  "crop_px": 1450,
+  "px_per_cm": 358,
+  "img_size": 256,
+  "capture": {
+    "width": 4608,
+    "height": 2592,
+    "timeout_ms": 1500,
+    "quality": 95,
+    "lens_position": 10.0
+  },
+  "model": "models/mnv3s.onnx",
+  "k_bad": 1.75,
+  "classes": ["controller_good", "controller_bad", "motors_good", "motors_bad", "power_good", "power_bad"],
+  "imagenet_mean": [0.485, 0.456, 0.406],
+  "imagenet_std": [0.229, 0.224, 0.225]
+}

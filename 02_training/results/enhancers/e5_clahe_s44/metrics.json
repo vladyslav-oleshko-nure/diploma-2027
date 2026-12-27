@@ -1,0 +1,334 @@
+{
+  "run": "e5_clahe_s44",
+  "config": "e5_clahe",
+  "seed": 44,
+  "val": {
+    "n": 523,
+    "accuracy": 0.8623326959847036,
+    "macro_f1": 0.8116091609945123,
+    "per_class": {
+      "controller_good": {
+        "precision": 0.875,
+        "recall": 0.9423076923076923,
+        "f1": 0.9074074074074073,
+        "support": 52
+      },
+      "controller_bad": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6,
+        "support": 18
+      },
+      "motors_good": {
+        "precision": 0.8809523809523809,
+        "recall": 0.9308176100628931,
+        "f1": 0.9051987767584098,
+        "support": 159
+      },
+      "motors_bad": {
+        "precision": 0.8225806451612904,
+        "recall": 0.6986301369863014,
+        "f1": 0.7555555555555556,
+        "support": 73
+      },
+      "power_good": {
+        "precision": 0.8838709677419355,
+        "recall": 0.9256756756756757,
+        "f1": 0.9042904290429042,
+        "support": 148
+      },
+      "power_bad": {
+        "precision": 0.8142857142857143,
+        "recall": 0.7808219178082192,
+        "f1": 0.7972027972027972,
+        "support": 73
+      }
+    },
+    "confusion": [
+      [
+        49,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        9,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        148,
+        10,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        20,
+        51,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        137,
+        11
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        15,
+        57
+      ]
+    ],
+    "quality_2class": {
+      "tp": 120,
+      "fp": 24,
+      "fn": 44,
+      "tn": 335,
+      "overkill_rate": 0.045889101338432124,
+      "escape_rate": 0.0841300191204589,
+      "defect_recall": 0.7317073170731707,
+      "defect_precision": 0.8333333333333334
+    },
+    "errors": {
+      "total": 72,
+      "category": 6,
+      "quality": 66
+    },
+    "loss": 0.4049987196922302,
+    "bootstrap_95ci": {
+      "n_boot": 1000,
+      "seed": 0,
+      "macro_f1": [
+        0.7565742120767337,
+        0.858326125182758
+      ],
+      "recall": {
+        "controller_good": [
+          0.8703502415458937,
+          1.0
+        ],
+        "controller_bad": [
+          0.26666666666666666,
+          0.75
+        ],
+        "motors_good": [
+          0.8930648435634105,
+          0.9685534591194969
+        ],
+        "motors_bad": [
+          0.591533290653009,
+          0.8028169014084507
+        ],
+        "power_good": [
+          0.8840495449949445,
+          0.9655172413793104
+        ],
+        "power_bad": [
+          0.684931506849315,
+          0.8735991379310345
+        ]
+      }
+    }
+  },
+  "test": {
+    "n": 534,
+    "accuracy": 0.8295880149812734,
+    "macro_f1": 0.7732713756873664,
+    "per_class": {
+      "controller_good": {
+        "precision": 0.8245614035087719,
+        "recall": 0.94,
+        "f1": 0.8785046728971964,
+        "support": 50
+      },
+      "controller_bad": {
+        "precision": 0.75,
+        "recall": 0.45,
+        "f1": 0.5625000000000001,
+        "support": 20
+      },
+      "motors_good": {
+        "precision": 0.8426966292134831,
+        "recall": 0.9036144578313253,
+        "f1": 0.8720930232558138,
+        "support": 166
+      },
+      "motors_bad": {
+        "precision": 0.6857142857142857,
+        "recall": 0.631578947368421,
+        "f1": 0.6575342465753424,
+        "support": 76
+      },
+      "power_good": {
+        "precision": 0.8782051282051282,
+        "recall": 0.9319727891156463,
+        "f1": 0.9042904290429044,
+        "support": 147
+      },
+      "power_bad": {
+        "precision": 0.8524590163934426,
+        "recall": 0.6933333333333334,
+        "f1": 0.7647058823529411,
+        "support": 75
+      }
+    },
+    "confusion": [
+      [
+        47,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        9,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        150,
+        15,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        28,
+        48,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        137,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        18,
+        52
+      ]
+    ],
+    "quality_2class": {
+      "tp": 116,
+      "fp": 27,
+      "fn": 55,
+      "tn": 336,
+      "overkill_rate": 0.05056179775280899,
+      "escape_rate": 0.10299625468164794,
+      "defect_recall": 0.6783625730994152,
+      "defect_precision": 0.8111888111888111
+    },
+    "errors": {
+      "total": 91,
+      "category": 9,
+      "quality": 82
+    },
+    "loss": 0.5480016469955444,
+    "bootstrap_95ci": {
+      "n_boot": 1000,
+      "seed": 0,
+      "macro_f1": [
+        0.7210195718663832,
+        0.8214774226942188
+      ],
+      "recall": {
+        "controller_good": [
+          0.8636363636363636,
+          1.0
+        ],
+        "controller_bad": [
+          0.23529411764705882,
+          0.6666666666666666
+        ],
+        "motors_good": [
+          0.8586788781535158,
+          0.9453699601240585
+        ],
+        "motors_bad": [
+          0.5205342465753424,
+          0.7396002435064936
+        ],
+        "power_good": [
+          0.8903058954393771,
+          0.9710144927536232
+        ],
+        "power_bad": [
+          0.5930124892334195,
+          0.7945205479452054
+        ]
+      }
+    }
+  },
+  "model": {
+    "arch": "mnv3s",
+    "params_total": 1524006,
+    "params_trainable_lp": 596998,
+    "macs_256": 72157184,
+    "checkpoint_mb": 5.942
+  },
+  "onnx": {
+    "ok": false,
+    "errors": [
+      "{'dynamo': True, 'opset_version': 18, 'external_data': False}: ModuleNotFoundError(\"No module named 'onnxscript'\")",
+      "{'dynamo': True, 'opset_version': 18}: ModuleNotFoundError(\"No module named 'onnxscript'\")",
+      "{'dynamo': False, 'opset_version': 17}: OnnxExporterError('Module onnx is not installed!')"
+    ]
+  },
+  "stages": [
+    {
+      "stage": "LP",
+      "epochs_run": 17,
+      "best_epoch": 12,
+      "best_val_macro_f1": 0.7668548991,
+      "best_val_loss": 0.43689805269241333,
+      "stop_reason": "early_stop(patience=5)",
+      "time_s": 21.6,
+      "lr": 0.001,
+      "max_epochs": 30,
+      "patience": 5
+    },
+    {
+      "stage": "FT",
+      "epochs_run": 26,
+      "best_epoch": 11,
+      "best_val_macro_f1": 0.811609161,
+      "best_val_loss": 0.4049987196922302,
+      "stop_reason": "early_stop(patience=15)",
+      "time_s": 71.0,
+      "lr": 0.0005,
+      "max_epochs": 100,
+      "patience": 15
+    }
+  ],
+  "train_time_s": 92.7,
+  "total_time_s": 93.6
+}

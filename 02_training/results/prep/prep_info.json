@@ -1,0 +1,16 @@
+{
+  "images": 2632,
+  "size": 256,
+  "resize": "longer side -> 256, PIL LANCZOS, then pad to 256x256 black (centered)",
+  "zero_dce": {
+    "repo": "https://github.com/Li-Chongyi/Zero-DCE_extension",
+    "weights": "Zero-DCE++/snapshots_Zero_DCE++/Epoch99.pth",
+    "weights_sha256": "ca8855b90df9a80fa4195a831f33d3476b1964f787eb70602797c773067f3b84",
+    "scale_factor": 1,
+    "applied": "after resize, before padding"
+  },
+  "exif_transpose": true,
+  "device": "cpu",
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu"
+}

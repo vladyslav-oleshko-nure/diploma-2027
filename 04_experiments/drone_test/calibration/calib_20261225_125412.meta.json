@@ -1,0 +1,21 @@
+{
+    "ColourCorrectionMatrix": [ 1.552323, -0.392837, -0.159481, -0.276759, 1.627196, -0.350432, -0.009958, -0.475201, 1.485169 ],
+    "FocusFoM": 7402,
+    "SensorBlackLevels": [ 4096, 4096, 4096, 4096 ],
+    "ColourTemperature": 5370,
+    "SensorTimestamp": 1268207089000,
+    "FrameWallClock": 1798196054832994560,
+    "ScalerCrop": "(16, 24)/4608x2592",
+    "LensPosition": 10.000000,
+    "DigitalGain": 1.000871,
+    "ControlListSequence": 0,
+    "AfState": 0,
+    "AfPauseState": 0,
+    "FrameDuration": 69669,
+    "Lux": 630.580811,
+    "ExposureTime": 27604,
+    "ColourGains": [ 2.237714, 1.699362 ],
+    "AnalogueGain": 1.122807,
+    "AeState": 1,
+    "SensorTemperature": 33.000000
+}

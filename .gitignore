@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== Матеріали дипломної роботи =====
+# Ваги і великі файли - лише через GitHub Releases
+*.pt
+*.pth
+*.zip
+*.onnx
+!03_prototype/models/mnv3s.onnx
+
+# Датасет опубліковано окремо (DOI)
+dataset/
+
+# Повнорозмірні кадри камери - у Releases
+04_experiments/drone_test/full_frames/
+
+# Секрети
+diploma
+diploma.pub
+id_*
+*.key
+*password*
+*пароль*
+
+# Службові файли
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini
+.DS_Store

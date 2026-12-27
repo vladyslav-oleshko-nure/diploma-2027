@@ -1,0 +1,11 @@
+[Unit]
+Description=QC prototype: own Wi-Fi network if no known network is available
+After=NetworkManager.service
+Wants=NetworkManager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/qc-wifi-fallback.sh
+
+[Install]
+WantedBy=multi-user.target

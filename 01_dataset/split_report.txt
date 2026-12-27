@@ -1,0 +1,13 @@
+Зв'язків same=1: 67; груп: 2566 (з 2632 зображень)
+
+клас               train    val   test   разом
+controller_good      152     52     50     254
+controller_bad        59     18     20      97
+motors_good          479    159    166     804
+motors_bad           219     73     76     368
+power_good           446    148    147     741
+power_bad            220     73     75     368
+разом               1575    523    534    2632
+частки: 59.8%, 19.9%, 20.3%
+
+Збережено: split.csv

@@ -1,0 +1,22 @@
+{
+  "images": 534,
+  "missing": 0,
+  "class_agreement_with_colab": 1.0,
+  "max_abs_prob_diff": 1.2e-05,
+  "mean_abs_prob_diff": 7.8e-07,
+  "macro_f1_pi": 0.8013,
+  "macro_f1_colab": 0.8013,
+  "accuracy_pi": 0.8333,
+  "defect_recall_k1": 0.731,
+  "defect_recall_k": 0.7719,
+  "k_bad": 1.75,
+  "macro_f1_k": 0.8103,
+  "infer_ms_mean": 22.31,
+  "infer_ms_median": 22.12,
+  "system": {
+    "temp_c": 41.8,
+    "arm_mhz": 1800,
+    "throttled": "0x0"
+  },
+  "model": "models/mnv3s.onnx"
+}

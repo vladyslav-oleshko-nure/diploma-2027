@@ -1,0 +1,16 @@
+# Шаблон для %USERPROFILE%\.ssh\config на ПК (див. INSTRUCTIONS.md, розділи 3 і 12).
+# <user> і <ip> - власні значення; приватний ключ у репозиторій не додається.
+Host qc
+    HostName <ip>
+    User <user>
+    IdentityFile ~/.ssh/diploma
+    ConnectTimeout 10
+    ServerAliveInterval 15
+    ServerAliveCountMax 4
+
+Host qc-ap
+    HostName 10.42.0.1
+    User <user>
+    IdentityFile ~/.ssh/diploma
+    HostKeyAlias <ip>
+    ConnectTimeout 10

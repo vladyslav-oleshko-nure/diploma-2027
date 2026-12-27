@@ -1,0 +1,12 @@
+# Ключові бібліотеки навчання (Google Colab, Python 3.13, Tesla T4).
+# Повний перелік пакетів кожної сесії - results/colab_env/requirements_*.txt
+torch==2.14.1
+torchvision==0.29.1
+onnx==1.23.2
+onnxruntime==1.32.0
+numpy==2.4.6
+pillow==11.3.0
+scikit-learn==1.6.1
+scipy==1.16.3
+matplotlib==3.10.0
+opencv-python-headless==5.0.0.93   # лише ML_04_Enhancers (CLAHE)
